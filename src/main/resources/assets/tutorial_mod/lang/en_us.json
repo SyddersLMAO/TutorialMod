@@ -7,5 +7,8 @@
   "item.tutorial_mod.adamantite_shovel": "Adamantite Shovel",
   "item.tutorial_mod.adamantite_hoe": "Adamantite Hoe",
 
-  "block.tutorial_mod.adamantite_block": "Adamantite Block"
+  "block.tutorial_mod.adamantite_block": "Adamantite Block",
+
+  "itemgroups.tutorial_mod.tutorial_mod_items": "Tutorial Items",
+  "itemgroups.tutorial_mod.tutorial_mod_blocks": "Tutorial Blocks"
 }
