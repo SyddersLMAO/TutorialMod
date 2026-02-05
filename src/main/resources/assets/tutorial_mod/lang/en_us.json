@@ -1,5 +1,11 @@
 {
   "item.tutorial_mod.adamantite_ingot": "Adamantite Ingot",
 
+  "item.tutorial_mod.adamantite_pickaxe": "Adamantite Pickaxe",
+  "item.tutorial_mod.adamantite_sword": "Adamantite Sword",
+  "item.tutorial_mod.adamantite_axe": "Adamantite Axe",
+  "item.tutorial_mod.adamantite_shovel": "Adamantite Shovel",
+  "item.tutorial_mod.adamantite_hoe": "Adamantite Hoe",
+
   "block.tutorial_mod.adamantite_block": "Adamantite Block"
 }

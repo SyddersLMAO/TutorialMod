@@ -21,5 +21,11 @@ public class ModModelProvider extends FabricModelProvider {
     @Override
     public void generateItemModels(ItemModelGenerator itemModelGenerator) {
         itemModelGenerator.register(ModItems.ADAMANTITE_INGOT, Models.GENERATED);
+
+        itemModelGenerator.register(ModItems.ADAMANTITE_PICKAXE, Models.HANDHELD);
+        itemModelGenerator.register(ModItems.ADAMANTITE_SWORD, Models.HANDHELD);
+        itemModelGenerator.register(ModItems.ADAMANTITE_AXE, Models.HANDHELD);
+        itemModelGenerator.register(ModItems.ADAMANTITE_SHOVEL, Models.HANDHELD);
+        itemModelGenerator.register(ModItems.ADAMANTITE_HOE, Models.HANDHELD);
     }
 }
