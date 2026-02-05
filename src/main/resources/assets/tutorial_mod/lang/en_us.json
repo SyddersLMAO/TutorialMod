@@ -1,3 +1,5 @@
 {
-  "item.tutorial_mod.adamantite_ingot": "Adamantite Ingot"
+  "item.tutorial_mod.adamantite_ingot": "Adamantite Ingot",
+
+  "block.tutorial_mod.adamantite_block": "Adamantite Block"
 }

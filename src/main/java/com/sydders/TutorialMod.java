@@ -1,5 +1,6 @@
 package com.sydders;
 
+import com.sydders.block.ModBlocks;
 import com.sydders.item.ModItems;
 import net.fabricmc.api.ModInitializer;
 
@@ -13,5 +14,6 @@ public class TutorialMod implements ModInitializer {
 	@Override
 	public void onInitialize() {
 		ModItems.initialize();
+		ModBlocks.initialize();
 	}
 }
